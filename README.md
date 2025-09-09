@@ -21,4 +21,4 @@ It demonstrates the use of core Java concepts, database connectivity, and CRUD o
 ## 📖 Notes
 - Database name: `stadium1`  
 - Tables: `matches`, `user`, `staff`, `ticket` (with sample data preloaded)  
-- `Stadium.java` → handles JDBC connection and database operationsThis project is a **Java-based Stadium Management System** that integrates with a **MySQL database** using **JDBC**.  
+- `Stadium.java` → handles JDBC connection and database operations.
